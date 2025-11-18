@@ -3,7 +3,8 @@ import { MongoClient, ServerApiVersion } from "mongodb";
 
 export const collectionNamesObj = {
    blogsCollection: "blogs",
-   authorsCollection:"authors"
+   authorsCollection:"authors",
+   usersCollection:"users"
    
 }
 
